@@ -1,5 +1,5 @@
 ---
-title: Thomas Oparinde
+title: thomas-oparinde
 emoji: 🚀
 colorFrom: indigo
 colorTo: gray
