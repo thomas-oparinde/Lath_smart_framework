@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+lautech_collab.db
+smart_university.db
+
+# Secret keys and uploads
+secret.key
+uploads/
+.gradio/
+
+# VS Code and system files
+.vscode/
+.DS_Store
+Thumbs.db
