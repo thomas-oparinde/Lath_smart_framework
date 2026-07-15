@@ -1,2 +1,5 @@
-gradio
+streamlit
+pandas
+numpy
 cryptography
+gradio
